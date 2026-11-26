@@ -1,0 +1,634 @@
+{
+  "schemaVersion": 1,
+  "assets": [
+    {
+      "sourceKey": "home-hero",
+      "figmaNodes": [
+        "3:632"
+      ],
+      "placement": "Home hero",
+      "source": "Dundeal Building/Photos/Home page/Hero.png",
+      "crop": "Full-bleed cover, centred on the kitchen",
+      "src": "/photos/home-hero.webp",
+      "alt": "New kitchen with a central island and full-height glazed doors",
+      "width": 2560,
+      "height": 1341
+    },
+    {
+      "sourceKey": "about-hero",
+      "figmaNodes": [
+        "23:483",
+        "27:879"
+      ],
+      "placement": "About hero and Outdoor Living feature",
+      "source": "Dundeal Building/Photos/About us Page/Hero_.png",
+      "crop": "Hero crops toward bottom; feature crop centred",
+      "src": "/photos/about-hero.webp",
+      "alt": "Covered outdoor dining area with timber cladding and dark steel framing",
+      "width": 1511,
+      "height": 1041
+    },
+    {
+      "sourceKey": "services-hero",
+      "figmaNodes": [
+        "27:766",
+        "32:684"
+      ],
+      "placement": "Services hero and first New Builds gallery photo",
+      "source": "Dundeal Building/Photos/All services page/hero.png",
+      "crop": "Centred full-bleed cover or square",
+      "src": "/photos/services-hero.webp",
+      "alt": "Steel framework and timber on an active building site",
+      "width": 964,
+      "height": 1632
+    },
+    {
+      "sourceKey": "new-builds-hero",
+      "figmaNodes": [
+        "32:592",
+        "32:685"
+      ],
+      "placement": "New Builds hero and second gallery photo",
+      "source": "Dundeal Building/Photos/New Builds page/Hero.png",
+      "crop": "Centred full-bleed cover or square",
+      "src": "/photos/new-builds-hero.webp",
+      "alt": "Single-storey brick house with a dark roof and wide windows",
+      "width": 1747,
+      "height": 900
+    },
+    {
+      "sourceKey": "contact-hero",
+      "figmaNodes": [
+        "22:229",
+        "32:588"
+      ],
+      "placement": "Contact hero and complete build feature",
+      "source": "Dundeal Building/Photos/Contact us Page/Hero.png",
+      "crop": "Centred full-bleed or portrait cover",
+      "src": "/photos/contact-hero.webp",
+      "alt": "Rows of timber roof trusses framed by scaffolding",
+      "width": 1725,
+      "height": 912
+    },
+    {
+      "sourceKey": "team-outside",
+      "figmaNodes": [
+        "3:777",
+        "23:556"
+      ],
+      "placement": "Home introduction and About company story",
+      "source": "Dundeal Building/Photos/Home page/About.jpg",
+      "crop": "Centred portrait crop",
+      "src": "/photos/team-outside.webp",
+      "alt": "Dundeal Building team together outside at an outdoor activity",
+      "width": 1422,
+      "height": 640
+    },
+    {
+      "sourceKey": "team-crew",
+      "figmaNodes": [
+        "23:566"
+      ],
+      "placement": "Wide team photo on About",
+      "source": "Dundeal Building/Photos/About us Page/Construction Crew Team Photo.png",
+      "crop": "Wide crop aligned near the top",
+      "src": "/photos/team-crew.webp",
+      "alt": "Dundeal Building crew lined up in their work clothes",
+      "width": 1672,
+      "height": 941,
+      "focal": {
+        "x": 50,
+        "y": 4
+      }
+    },
+    {
+      "sourceKey": "new-build-card",
+      "figmaNodes": [
+        "3:2136",
+        "24:661"
+      ],
+      "placement": "Home New Builds card and About mission",
+      "source": "Dundeal Building/Photos/Home page/New builds.png",
+      "crop": "Centred portrait or landscape crop",
+      "src": "/photos/new-build-card.webp",
+      "alt": "Two-storey home under construction beside a timber fence",
+      "width": 1350,
+      "height": 1043
+    },
+    {
+      "sourceKey": "renovation-card",
+      "figmaNodes": [
+        "3:2142"
+      ],
+      "placement": "Home Renovations card",
+      "source": "Dundeal Building/Photos/Home page/reno.png",
+      "crop": "Centred portrait crop",
+      "src": "/photos/renovation-card.webp",
+      "alt": "Renovated kitchen with black cabinetry and a large island",
+      "width": 1250,
+      "height": 937
+    },
+    {
+      "sourceKey": "outdoor-card",
+      "figmaNodes": [
+        "3:2149",
+        "30:560",
+        "149:775"
+      ],
+      "placement": "Home Outdoor Living card and Outdoor Living gallery",
+      "source": "Dundeal Building/Photos/Home page/outdoor.png",
+      "crop": "Centred portrait or square crop",
+      "src": "/photos/outdoor-card.webp",
+      "alt": "Timber deck along the front of a house during construction",
+      "width": 1300,
+      "height": 1300
+    },
+    {
+      "sourceKey": "timber-entry",
+      "figmaNodes": [
+        "3:1997"
+      ],
+      "placement": "First photo in Home projects",
+      "source": "Figma MCP export",
+      "crop": "Centred square crop",
+      "src": "/photos/timber-entry.webp",
+      "alt": "Timber-clad entrance with a dark front door",
+      "width": 832,
+      "height": 1109
+    },
+    {
+      "sourceKey": "modern-home",
+      "figmaNodes": [
+        "3:1998"
+      ],
+      "placement": "Second photo in Home projects",
+      "source": "Figma MCP export",
+      "crop": "Centred square crop",
+      "src": "/photos/modern-home.webp",
+      "alt": "Dark single-storey house with light timber detailing",
+      "width": 1200,
+      "height": 540
+    },
+    {
+      "sourceKey": "gated-home",
+      "figmaNodes": [
+        "3:1999",
+        "32:686"
+      ],
+      "placement": "Third photo in Home and New Builds projects",
+      "source": "Dundeal Building/Photos/New Builds page/39b2a46d3a03ade97dccf6472a1bbfdb400b3040.png",
+      "crop": "Centred square crop",
+      "src": "/photos/gated-home.webp",
+      "alt": "Two-storey home viewed from its gated driveway",
+      "width": 1360,
+      "height": 1051
+    },
+    {
+      "sourceKey": "timber-truss-feature",
+      "figmaNodes": [
+        "27:757"
+      ],
+      "placement": "New Builds feature on Services",
+      "source": "Figma MCP export",
+      "crop": "Preserves the supplied portrait crop",
+      "src": "/photos/timber-truss-feature.webp",
+      "alt": "Close view of timber roof trusses against a clear blue sky",
+      "width": 1232,
+      "height": 1280
+    },
+    {
+      "sourceKey": "renovation-sink",
+      "figmaNodes": [
+        "27:868",
+        "27:838"
+      ],
+      "placement": "Renovations feature and third gallery photo",
+      "source": "Figma MCP export",
+      "crop": "Preserves the source crop and tonal treatment",
+      "src": "/photos/renovation-sink.webp",
+      "alt": "Stainless steel kitchen sink beside a sunlit window",
+      "width": 382,
+      "height": 508
+    },
+    {
+      "sourceKey": "bathroom-vanity",
+      "figmaNodes": [
+        "27:836"
+      ],
+      "placement": "First photo in Renovations gallery",
+      "source": "Dundeal Building/Photos/RENOVATIONS Section/Modern Charcoal Vanity with Backlit Arch Mirror.png",
+      "crop": "Centred square crop",
+      "src": "/photos/bathroom-vanity.webp",
+      "alt": "White bathroom vanity below a backlit arched mirror",
+      "width": 754,
+      "height": 1300
+    },
+    {
+      "sourceKey": "renovated-lounge",
+      "figmaNodes": [
+        "27:837"
+      ],
+      "placement": "Second photo in Renovations gallery",
+      "source": "Dundeal Building/Photos/RENOVATIONS Section/Modern Open-Plan Interior with Leather Sofa.png",
+      "crop": "Centred square crop",
+      "src": "/photos/renovated-lounge.webp",
+      "alt": "Open-plan living area with a leather sofa and wide sliding doors",
+      "width": 768,
+      "height": 1300
+    },
+    {
+      "sourceKey": "charcoal-bathroom",
+      "figmaNodes": [
+        "27:839"
+      ],
+      "placement": "Fourth photo in Renovations gallery",
+      "source": "Dundeal Building/Photos/RENOVATIONS Section/Minimalist Charcoal Marble Bathroom.png",
+      "crop": "Centred square crop",
+      "src": "/photos/charcoal-bathroom.webp",
+      "alt": "Dark bathroom vanity beneath a wide rectangular mirror",
+      "width": 768,
+      "height": 1300
+    },
+    {
+      "sourceKey": "outdoor-deck",
+      "figmaNodes": [
+        "30:558"
+      ],
+      "placement": "First photo in Outdoor Living gallery",
+      "source": "Dundeal Building/Photos/OUTDOOR LIVING Section/Modern House with Timber Deck.png",
+      "crop": "Centred square crop",
+      "src": "/photos/outdoor-deck.webp",
+      "alt": "Timber deck beside a modern dark-clad home",
+      "width": 1400,
+      "height": 898
+    },
+    {
+      "sourceKey": "gable-build",
+      "figmaNodes": [
+        "30:559"
+      ],
+      "placement": "Second photo in Outdoor Living gallery",
+      "source": "Dundeal Building/Photos/OUTDOOR LIVING Section/Screenshot 2026-11-26 at 1.46.52 PM.jpeg",
+      "crop": "Centred square crop",
+      "src": "/photos/gable-build.webp",
+      "alt": "Exposed timber framing beneath the gable of a house",
+      "width": 648,
+      "height": 659
+    },
+    {
+      "sourceKey": "outdoor-timber",
+      "figmaNodes": [
+        "30:561"
+      ],
+      "placement": "Fourth photo in Outdoor Living gallery",
+      "source": "Figma MCP export",
+      "crop": "Centred square crop",
+      "src": "/photos/outdoor-timber.webp",
+      "alt": "Sheltered timber-clad entrance beneath a dark roof",
+      "width": 720,
+      "height": 960
+    },
+    {
+      "sourceKey": "plans-to-handover",
+      "figmaNodes": [
+        "32:671"
+      ],
+      "placement": "Plans to Handover feature",
+      "source": "Figma MCP export",
+      "crop": "Preserves the supplied portrait crop",
+      "src": "/photos/plans-to-handover.webp",
+      "alt": "Exterior walls and window openings during an early building stage",
+      "width": 1232,
+      "height": 1280
+    },
+    {
+      "sourceKey": "timber-framing",
+      "figmaNodes": [
+        "32:687"
+      ],
+      "placement": "Fourth photo in New Builds gallery",
+      "source": "Figma MCP export",
+      "crop": "Centred square crop",
+      "src": "/photos/timber-framing.webp",
+      "alt": "Timber wall framing on an open construction site",
+      "width": 1266,
+      "height": 832
+    },
+    {
+      "sourceKey": "hawkes-bay-map",
+      "figmaNodes": [
+        "3:2036",
+        "23:381"
+      ],
+      "placement": "Map on Home and Contact",
+      "source": "Figma MCP export",
+      "crop": "Centred crop matches the supplied regional map",
+      "src": "/photos/hawkes-bay-map.webp",
+      "alt": "Map of the Hawke’s Bay region, including Napier and Hastings",
+      "width": 890,
+      "height": 1014
+    },
+    {
+      "sourceKey": "brand-logo",
+      "figmaNodes": [
+        "149:828",
+        "149:859",
+        "149:890",
+        "149:921",
+        "22:276",
+        "149:1079",
+        "149:1112",
+        "149:1145",
+        "149:1211",
+        "23:297"
+      ],
+      "placement": "Header, footer and HTML enquiry email",
+      "source": "Dundeal Building/Logo/Dundeal Building Neon House Logo.png",
+      "crop": "Tight transparent canvas around the approved wordmark",
+      "src": "/brand/dundeal-logo.png",
+      "alt": "Dundeal Building",
+      "width": 640,
+      "height": 232
+    },
+    {
+      "sourceKey": "favicon",
+      "figmaNodes": [
+        "149:828"
+      ],
+      "placement": "Browser, bookmarks and search",
+      "source": "Approved logo in the supplied ZIP",
+      "crop": "House portion of approved mark on a square black canvas",
+      "src": "/favicon.png",
+      "alt": "",
+      "width": 64,
+      "height": 64
+    },
+    {
+      "sourceKey": "proof-client",
+      "figmaNodes": [
+        "3:650"
+      ],
+      "placement": "Shared proof strip",
+      "source": "Figma MCP export",
+      "crop": "Original transparent canvas in a 56 × 60 reference slot",
+      "src": "/icons/proof-client.webp",
+      "alt": "",
+      "width": 180,
+      "height": 180
+    },
+    {
+      "sourceKey": "proof-area",
+      "figmaNodes": [
+        "3:657"
+      ],
+      "placement": "Shared proof strip",
+      "source": "Figma MCP export",
+      "crop": "Original transparent canvas in a 54 × 58 reference slot",
+      "src": "/icons/proof-area.webp",
+      "alt": "",
+      "width": 180,
+      "height": 180
+    },
+    {
+      "sourceKey": "proof-years",
+      "figmaNodes": [
+        "3:658"
+      ],
+      "placement": "Shared proof strip",
+      "source": "Figma MCP export",
+      "crop": "Original transparent canvas in a 57 × 59 reference slot",
+      "src": "/icons/proof-years.webp",
+      "alt": "",
+      "width": 180,
+      "height": 180
+    },
+    {
+      "sourceKey": "proof-workmanship",
+      "figmaNodes": [
+        "3:659"
+      ],
+      "placement": "Shared proof strip",
+      "source": "Figma MCP export",
+      "crop": "Original transparent canvas in a 50 × 53 reference slot",
+      "src": "/icons/proof-workmanship.webp",
+      "alt": "",
+      "width": 180,
+      "height": 180
+    },
+    {
+      "sourceKey": "lbp-badge",
+      "figmaNodes": [
+        "25:689",
+        "27:927"
+      ],
+      "placement": "About and Services credentials",
+      "source": "Figma MCP export",
+      "crop": "Full credential mark",
+      "src": "/brand/lbp.png",
+      "alt": "Licensed Building Practitioner — Building Confidence",
+      "width": 164,
+      "height": 168
+    },
+    {
+      "sourceKey": "icon-arrow",
+      "figmaNodes": [
+        "4:245"
+      ],
+      "placement": "Buttons",
+      "source": "Figma MCP export",
+      "crop": "Original SVG viewBox",
+      "src": "/icons/arrow.svg",
+      "alt": "",
+      "width": 22,
+      "height": 22
+    },
+    {
+      "sourceKey": "icon-chevron-down",
+      "figmaNodes": [
+        "I149:832;517:5508;754:4697"
+      ],
+      "placement": "Services disclosure",
+      "source": "Figma MCP export",
+      "crop": "Original SVG viewBox",
+      "src": "/icons/chevron-down.svg",
+      "alt": "",
+      "width": 22,
+      "height": 22
+    },
+    {
+      "sourceKey": "icon-field-chevron",
+      "figmaNodes": [
+        "I3:2035;685:16992;1295:15212"
+      ],
+      "placement": "Service field",
+      "source": "Figma MCP export",
+      "crop": "Original SVG viewBox",
+      "src": "/icons/field-chevron.svg",
+      "alt": "",
+      "width": 22,
+      "height": 22
+    },
+    {
+      "sourceKey": "icon-previous",
+      "figmaNodes": [
+        "I3:2010;1922:11663"
+      ],
+      "placement": "Gallery navigation",
+      "source": "Figma MCP export",
+      "crop": "Original SVG viewBox",
+      "src": "/icons/previous.svg",
+      "alt": "",
+      "width": 26,
+      "height": 26
+    },
+    {
+      "sourceKey": "icon-next",
+      "figmaNodes": [
+        "I3:2011;1924:276"
+      ],
+      "placement": "Gallery navigation",
+      "source": "Figma MCP export",
+      "crop": "Original SVG viewBox",
+      "src": "/icons/next.svg",
+      "alt": "",
+      "width": 26,
+      "height": 26
+    },
+    {
+      "sourceKey": "icon-value",
+      "figmaNodes": [
+        "3:737"
+      ],
+      "placement": "Shared values",
+      "source": "Figma MCP export",
+      "crop": "Original SVG viewBox",
+      "src": "/icons/value.svg",
+      "alt": "",
+      "width": 48,
+      "height": 48
+    },
+    {
+      "sourceKey": "icon-email",
+      "figmaNodes": [
+        "3:2016"
+      ],
+      "placement": "Contact details",
+      "source": "Figma MCP export",
+      "crop": "Original SVG viewBox",
+      "src": "/icons/email.svg",
+      "alt": "",
+      "width": 56,
+      "height": 56
+    },
+    {
+      "sourceKey": "icon-phone",
+      "figmaNodes": [
+        "3:2022"
+      ],
+      "placement": "Contact details",
+      "source": "Figma MCP export",
+      "crop": "Original SVG viewBox",
+      "src": "/icons/phone.svg",
+      "alt": "",
+      "width": 56,
+      "height": 56
+    },
+    {
+      "sourceKey": "icon-location",
+      "figmaNodes": [
+        "3:2028"
+      ],
+      "placement": "Contact details",
+      "source": "Figma MCP export",
+      "crop": "Original SVG viewBox",
+      "src": "/icons/location.svg",
+      "alt": "",
+      "width": 56,
+      "height": 56
+    },
+    {
+      "sourceKey": "icon-facebook",
+      "figmaNodes": [
+        "149:1109"
+      ],
+      "placement": "Footers",
+      "source": "Figma MCP export",
+      "crop": "Original SVG viewBox",
+      "src": "/icons/facebook.svg",
+      "alt": "",
+      "width": 36,
+      "height": 36
+    },
+    {
+      "sourceKey": "home-share",
+      "figmaNodes": [
+        "3:632"
+      ],
+      "placement": "Social metadata",
+      "source": "Local copy of home-hero",
+      "crop": "1200 × 630 crop of the approved hero photo",
+      "src": "/share/home.jpg",
+      "alt": "New kitchen with a central island and full-height glazed doors",
+      "width": 1200,
+      "height": 630
+    },
+    {
+      "sourceKey": "about-share",
+      "figmaNodes": [
+        "23:483"
+      ],
+      "placement": "Social metadata",
+      "source": "Local copy of about-hero",
+      "crop": "1200 × 630 crop of the approved hero photo",
+      "src": "/share/about.jpg",
+      "alt": "Covered outdoor dining area with timber cladding and dark steel framing",
+      "width": 1200,
+      "height": 630
+    },
+    {
+      "sourceKey": "services-share",
+      "figmaNodes": [
+        "27:766"
+      ],
+      "placement": "Social metadata",
+      "source": "Local copy of services-hero",
+      "crop": "1200 × 630 crop of the approved hero photo",
+      "src": "/share/services.jpg",
+      "alt": "Steel framework and timber on an active building site",
+      "width": 1200,
+      "height": 630
+    },
+    {
+      "sourceKey": "new-builds-share",
+      "figmaNodes": [
+        "32:592"
+      ],
+      "placement": "Social metadata",
+      "source": "Local copy of new-builds-hero",
+      "crop": "1200 × 630 crop of the approved hero photo",
+      "src": "/share/new-builds.jpg",
+      "alt": "Single-storey brick house with a dark roof and wide windows",
+      "width": 1200,
+      "height": 630
+    },
+    {
+      "sourceKey": "contact-share",
+      "figmaNodes": [
+        "22:229"
+      ],
+      "placement": "Social metadata",
+      "source": "Local copy of contact-hero",
+      "crop": "1200 × 630 crop of the approved hero photo",
+      "src": "/share/contact.jpg",
+      "alt": "Rows of timber roof trusses framed by scaffolding",
+      "width": 1200,
+      "height": 630
+    }
+  ],
+  "excluded": [
+    {
+      "figmaNode": "3:2000",
+      "reason": "Alternate crop of the same timber entrance as 3:1997. Retained the first occurrence in the Home gallery."
+    }
+  ]
+}
