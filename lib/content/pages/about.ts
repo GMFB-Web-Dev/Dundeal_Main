@@ -21,7 +21,7 @@ export const about = {
         "Sam’s path into building began in Australia, where he moved at 17 to play professional rugby. Alongside rugby, he was given a job in construction and quickly discovered that building was the career he truly enjoyed. After returning to New Zealand, Sam stepped away from professional rugby and committed himself fully to learning the trade.",
         "He spent around eight years gaining practical experience before completing his apprenticeship, having already worked on and managed major residential projects. With approximately 23 years in the industry, Sam is now an experienced Licensed Building Practitioner who remains hands-on with clients and worksites. His straightforward, practical approach has shaped Dundeal Building since he founded the company in 2009.",
       ],
-      image: photos.teamOutside,
+      image: photos.outdoorCard,
       imageSide: "right",
       cta: links.contactUs,
     },

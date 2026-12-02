@@ -21,7 +21,7 @@ export const home = {
         "Dundeal Building is a hands on building company proudly servicing Hawke’s Bay. Led by Sam, who brings 23 years of experience and 17 years in business, the team is built on trust, quality workmanship and strong client care. With long standing builders including Kaylin, Jake and Sammy, clients are supported by an experienced team who care about doing the job properly.",
         "Every project is matched with the right builder, helping clients feel comfortable from planning through to colours, finishes and final details. Our mission is to guide every client with honesty, skill and care, going the extra mile to deliver work they are proud of.",
       ],
-      image: photos.teamOutside,
+      image: photos.newBuildsHero,
       imageSide: "right",
       cta: links.aboutUs,
     },
